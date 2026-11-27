@@ -46,3 +46,13 @@ python3 netscout.py --json cloudflare.com
 ## Лицензия
 
 MIT
+
+## Демо и адрес запуска
+
+[Открыть GitHub Pages](https://mainstarkov.github.io/netscout/).
+
+Терминальная утилита, HTTP-порт не требуется.
+
+```sh
+python3 netscout.py --help
+```
