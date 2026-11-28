@@ -1,5 +1,7 @@
 # 🌐 NetScout
 
+**[Попробовать демо](https://mainstarkov.github.io/portfolio/play/?project=netscout)**
+
 Консольная диагностика доменов и IP-адресов. Формирует сводку по DNS, сертификату и HTTP-заголовкам.
 
 [Открыть демо](https://mainstarkov.github.io/netscout/)
